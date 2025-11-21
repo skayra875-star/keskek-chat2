@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Keşkek Yapay Zeka - Sesli Premium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Keşkek Yapay Zeka</h1>
+    <p class="subtitle">Anahtar kelime tabanlı, sesli konuşan demo</p>
+  </header>
+
+  <main class="card">
+    <section id="chat" class="chat"></section>
+
+    <div class="controls">
+      <input id="input" placeholder="Mesajınızı yazın veya mikrofonla konuşun..." autocomplete="off">
+      <div class="buttons">
+        <button id="micBtn" class="mic">🎤 Başla</button>
+        <button id="sendBtn" class="send">Gönder</button>
+        <button id="premiumBtn" class="premium">💎 Premium Al</button>
+      </div>
+    </div>
+
+    <div class="info">
+      <span id="quota">Günlük kullanılan: 0 / 15</span>
+      <span id="voiceName" class="muted"></span>
+      <span id="premiumStatus" class="muted"></span>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="#" id="termsBtn">Kullanım Koşulları</a>
+    <span class="muted">|</span>
+    <a href="#" id="devsBtn">Yapımcılar</a> 
+  </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Keşkek yapay zeka danışmanlığına hoşgeldiniz. :)</h2>
+      <p>Burada istediğinizi sorabilirsiniz ancak <strong>küfürlü veya dinsel konular konuşmak yasaktır</strong>.
+      Bu tarz mesajlara cevap vermeyecektir.</p>
+      <p>Devam etmek isterseniz <strong>günlük 15 soruluk hakkınızı</strong> kullanabilir veya <strong>5 gün ard arda konuşarak premium kazanabilirsiniz.</strong></p>
+      <p><em>İyi eğlenceler! :)</em></p>
+      <div class="modal-actions">
+        <button id="closeModal">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="premiumModal" class="modal">
+    <div class="modal-content">
+      <h2>Premium Bilgisi</h2>
+      <p>Premium, uygulamayı <strong>5 gün ard arda</strong> kullandığınızda otomatik olarak aktif olacaktır.</p>
+      <div class="modal-actions">
+        <button id="closePremium">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="devsModal" class="modal">
+    <div class="modal-content">
+      <h2>Yapımcılar</h2>
+      <ul>
+        <li>Çınar Berk</li>
+        <li>Kayra Şener</li>
+        <li>Eyüp Tuna</li>
+        <li>Yiğit Kerem</li>
+      </ul>
+      <div class="modal-actions">
+        <button id="closeDevs">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
